@@ -1,0 +1,121 @@
+/* General Styles */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  margin: 0;
+
+  background-color: #fffbea;
+
+  color: #333;
+
+}
+
+/* Header */
+
+header {
+
+  background-color: #8b5e3c;
+
+  color: #fff;
+
+  padding: 2rem;
+
+  text-align: center;
+
+}
+
+/* Filter Buttons */
+
+.filters {
+
+  text-align: center;
+
+  margin: 1.5rem 0;
+
+}
+
+.filters button {
+
+  background-color: #8b5e3c;
+
+  color: white;
+
+  border: none;
+
+  margin: 0.3rem;
+
+  padding: 0.6rem 1.2rem;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  transition: background-color 0.3s;
+
+}
+
+.filters button:hover {
+
+  background-color: #a47048;
+
+}
+
+/* Design Cards Grid */
+
+.design-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+  gap: 1.5rem;
+
+  padding: 2rem;
+
+}
+
+.design-card {
+
+  background-color: #fff;
+
+  border: 1px solid #ddd;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+  transition: transform 0.2s;
+
+}
+
+.design-card:hover {
+
+  transform: scale(1.02);
+
+}
+
+.design-card img {
+
+  width: 100%;
+
+  height: auto;
+
+}
+
+.design-card h3 {
+
+  color: #8b5e3c;
+
+  padding: 0.5rem;
+
+}
+
+.design-card p {
+
+  padding: 0 0.5rem 1rem;
+
+}
